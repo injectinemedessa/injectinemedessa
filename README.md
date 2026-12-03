@@ -93,3 +93,8 @@ Always at Docks or DW area
 <div align="center">
 
 ![](https://64.media.tumblr.com/9fd7f055daaa9bd6edc53b1491cfab42/84a2acb32aa3bcca-0a/s1280x1920/3979b3171d992ecd4a5cc2393cff79ea1ea53f15.pnj)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Mountains+of+Christmas&size=50&duration=3700&pause=100&color=8FC6DA&center=true&vCenter=true&width=900&height=90&lines=You+were+always%2C+always+such+a+bore;But+now+you+won't+nag+no+more;Silence+is+golden%2C+you+know;Dead+boys+don't+say+no)](https://git.io/typing-svg)
+
+</div>
+
